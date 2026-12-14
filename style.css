@@ -345,6 +345,11 @@ section > .container > p,
   border-bottom: 1px solid var(--border);
 }
 
+/* Anchor taller screenshots to the top so headers stay visible */
+.project-img--top {
+  object-position: center top;
+}
+
 .project-body {
   padding: 1.5rem;
   display: flex;
