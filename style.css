@@ -377,7 +377,57 @@ section > .container > p,
   text-decoration: none;
 }
 
-/* ---------- 8. Contact form (Flexbox) ---------- */
+/* ---------- 8. Certificates layout (CSS Grid cards) ---------- */
+.certificates-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.75rem;
+  margin-top: 1.5rem;
+}
+
+.certificate-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.certificate-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 28px rgba(15, 23, 42, 0.12);
+}
+
+/* Show the whole certificate, never cropped */
+.certificate-img {
+  width: 100%;
+  background: var(--bg);
+  border-bottom: 1px solid var(--border);
+}
+
+.certificate-body {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  flex: 1;
+}
+
+.certificate-meta {
+  color: var(--primary);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.certificate-body p:not(.certificate-meta) {
+  color: var(--muted);
+  font-size: 0.96rem;
+}
+
+/* ---------- 9. Contact form (Flexbox) ---------- */
 .contact-form {
   background: var(--surface);
   border: 1px solid var(--border);
@@ -441,7 +491,7 @@ button[type="submit"]:focus {
   background: var(--primary-dark);
 }
 
-/* ---------- 9. Footer ---------- */
+/* ---------- 10. Footer ---------- */
 .site-footer {
   background: var(--heading);
   color: #cbd5e1;
@@ -450,7 +500,7 @@ button[type="submit"]:focus {
   font-size: 0.9rem;
 }
 
-/* ---------- 10. Responsive: tablet + mobile (media queries) ---------- */
+/* ---------- 11. Responsive: tablet + mobile (media queries) ---------- */
 @media (max-width: 800px) {
   .hero-name {
     font-size: 1.9rem;
@@ -467,7 +517,8 @@ button[type="submit"]:focus {
     gap: 1rem;
   }
 
-  .projects-grid {
+  .projects-grid,
+  .certificates-grid {
     grid-template-columns: 1fr;
   }
 
