@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Deepika Panthee — Software Engineer</title>
+  <meta name="description" content="Personal portfolio of Deepika Panthee, Software Engineer.">
+  <!-- External stylesheet: all styling lives in style.css (no inline styles) -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Skip link for accessibility -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ============ Site Header + Primary Navigation ============ -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <h1>Deepika Panthee</h1>
+        <span class="tagline">Software Engineer</span>
+      </div>
+      <nav class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#about">About &amp; Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#certificates">Certificates</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ Hero: portrait on top + animated name ============ -->
+    <section class="hero" aria-labelledby="hero-name">
+      <div class="container hero-inner">
+        <img class="profile-img hero-img" src="images/profile.png" alt="Portrait of Deepika Panthee">
+        <h2 id="hero-name" class="hero-name" aria-label="DEEPIKA PANTHEE"><span aria-hidden="true">D</span><span aria-hidden="true">E</span><span aria-hidden="true">E</span><span aria-hidden="true">P</span><span aria-hidden="true">I</span><span aria-hidden="true">K</span><span aria-hidden="true">A</span><span class="hero-space" aria-hidden="true"> </span><span aria-hidden="true">P</span><span aria-hidden="true">A</span><span aria-hidden="true">N</span><span aria-hidden="true">T</span><span aria-hidden="true">H</span><span aria-hidden="true">E</span><span aria-hidden="true">E</span></h2>
+        <p class="hero-role">Software Engineer</p>
+      </div>
+    </section>
+
+    <!-- ============ About & Skills Section ============ -->
+    <section id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <h2 id="about-heading">About &amp; Skills</h2>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              I am a software engineer who enjoys turning ideas into working software.
+              My work focuses on writing clear, efficient code and solving practical
+              problems with well-structured programs.
+            </p>
+            <p>
+              I am constantly improving my skills through hands-on projects, from
+              building web tools to experimenting with machine learning. I believe in
+              writing code that is readable, reliable, and easy to maintain.
+            </p>
+
+            <!-- Technical skills in 3 aesthetic columns -->
+            <div class="skills">
+              <h3>Technical Skills</h3>
+              <dl class="skills-columns">
+                <div class="skill-group">
+                  <dt>Languages</dt>
+                  <dd>Python</dd>
+                  <dd>C</dd>
+                  <dd>JavaScript</dd>
+                  <dd>C++</dd>
+                </div>
+                <div class="skill-group">
+                  <dt>Databases</dt>
+                  <dd>SQL</dd>
+                </div>
+                <div class="skill-group">
+                  <dt>Tools</dt>
+                  <dd>GitHub</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Projects Section ============ -->
+    <section id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <h2 id="projects-heading">Projects</h2>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card">
+            <img class="project-img" src="images/url-shortner.png" alt="Screenshot of the URL Shortener project">
+            <div class="project-body">
+              <h3>URL Shortener</h3>
+              <details class="project-details" open>
+                <summary>Description</summary>
+                <p>
+                  A lightweight web service that converts long, unwieldy URLs into short
+                  and shareable links. It generates a unique alias for every URL,
+                  redirects visitors to the original address, and keeps track of how
+                  many times each link has been clicked.
+                </p>
+              </details>
+              <p>
+                <a class="btn" href="https://github.com/deepikapanthee/url-shortner" rel="noopener">View repository on GitHub</a>
+              </p>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card">
+            <img class="project-img" src="images/digit-recognizer.png" alt="Screenshot of the Digit Recognizer project">
+            <div class="project-body">
+              <h3>Digit Recognizer</h3>
+              <details class="project-details" open>
+                <summary>Description</summary>
+                <p>
+                  A machine learning application that identifies handwritten digits from
+                  0 to 9. It predicts the digit contained in any input image with
+                  high accuracy.
+                </p>
+              </details>
+              <p>
+                <a class="btn" href="https://github.com/deepikapanthee/digit-recognizer" rel="noopener">View repository on GitHub</a>
+              </p>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card">
+            <img class="project-img" src="images/project-todo-api.png" alt="Screenshot of the integration test suite for the Collaborative To-Do REST API, showing 16 of 16 tests passing">
+            <div class="project-body">
+              <h3>Collaborative To-Do REST API</h3>
+              <details class="project-details" open>
+                <summary>Description</summary>
+                <p>
+                  A production-ready REST API for a collaborative to-do application,
+                  built with Node.js, Express and MongoDB. It provides full CRUD
+                  endpoints with request validation, filtering and search, consistent
+                  status codes and centralised error handling — all covered by an
+                  automated integration test suite.
+                </p>
+              </details>
+              <p>
+                <a class="btn" href="https://github.com/deepikapanthee/collaborative-todo-rest-api" rel="noopener">View repository on GitHub</a>
+              </p>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card">
+            <img class="project-img project-img--top" src="images/project-weather-app.png" alt="Screenshot of the SkyCast weather dashboard showing live conditions for Kathmandu, Nepal">
+            <div class="project-body">
+              <h3>SkyCast — Multi-Page Weather App</h3>
+              <details class="project-details" open>
+                <summary>Description</summary>
+                <p>
+                  A responsive multi-page weather app built with React and React
+                  Router. It pulls live conditions from the Open-Meteo REST API,
+                  lets you switch between seven cities and °C/°F units, and keeps
+                  your theme and unit preferences in Local Storage across visits.
+                </p>
+              </details>
+              <p>
+                <a class="btn" href="https://github.com/deepikapanthee/multi-page-weather-app" rel="noopener">View repository on GitHub</a>
+              </p>
+            </div>
+          </article>
+
+          <!-- Project 5 -->
+          <article class="project-card">
+            <img class="project-img" src="images/project-wordle.png" alt="Screenshot of the Wordle Clone game board and on-screen keyboard">
+            <div class="project-body">
+              <h3>Wordle Clone</h3>
+              <details class="project-details" open>
+                <summary>Description</summary>
+                <p>
+                  A functional clone of the word game Wordle, built with React. A
+                  component architecture drives a 6×5 game board with centralized
+                  state, physical and on-screen keyboard input, classic
+                  green/yellow/grey tile evaluation, and a game-over modal that
+                  reveals the solution.
+                </p>
+              </details>
+              <p>
+                <a class="btn" href="https://github.com/deepikapanthee/Wordle" rel="noopener">View repository on GitHub</a>
+              </p>
+            </div>
+          </article>
+
+          <!-- Project 6 -->
+          <article class="project-card">
+            <img class="project-img" src="images/project-image-slider.png" alt="Screenshot of the Image Slider Library showing a photo slide with arrow controls and indicator dots">
+            <div class="project-body">
+              <h3>Image Slider Library</h3>
+              <details class="project-details" open>
+                <summary>Description</summary>
+                <p>
+                  A modular vanilla JavaScript image slider built from scratch with
+                  no plugins. It features arrows and clickable indicator dots, a
+                  seamless infinite loop via slide cloning, keyboard and touch-swipe
+                  support, and a reusable ES6 class with fully responsive styling.
+                </p>
+              </details>
+              <p>
+                <a class="btn" href="https://github.com/deepikapanthee/Image-Slider" rel="noopener">View repository on GitHub</a>
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Certificates Section ============ -->
+    <section id="certificates" aria-labelledby="certificates-heading">
+      <div class="container">
+        <h2 id="certificates-heading">Certificates</h2>
+
+        <div class="certificates-grid">
+          <!-- Certificate 1 -->
+          <article class="certificate-card">
+            <img class="certificate-img" src="images/certificate-networking-basics.png" alt="Cisco Networking Academy Certificate of Course Completion for Networking Basics, awarded to Deepika Panthee">
+            <div class="certificate-body">
+              <h3>Networking Basics</h3>
+              <p class="certificate-meta">Cisco Networking Academy &middot; Issued Nov 19, 2026</p>
+              <p>
+                Earned the student-level credential for completing the Networking
+                Basics course, covering network communication, standards and
+                protocols, Ethernet networks, IP and IPv6 addressing, routing,
+                connectivity troubleshooting, and secure wireless configuration.
+              </p>
+            </div>
+          </article>
+
+          <!-- Certificate 2 -->
+          <article class="certificate-card">
+            <img class="certificate-img" src="images/certificate-linux-unhatched.png" alt="Cisco Networking Academy certificate awarded to Deepika Panthee for completing Linux Unhatched">
+            <div class="certificate-body">
+              <h3>Linux Unhatched</h3>
+              <p class="certificate-meta">Cisco Networking Academy &middot; Completed Dec 02, 2026</p>
+              <p>
+                Successfully completed the Linux Unhatched course offered by
+                Networking Academy through the Cisco Networking Academy program,
+                building a foundation in Linux and the command line.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Contact Section ============ -->
+    <section id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <h2 id="contact-heading">Contact</h2>
+        <form class="contact-form" action="mailto:deepikapanthee@gmail.com" method="post" enctype="text/plain">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" autocomplete="name" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="6" required></textarea>
+          </div>
+          <div class="form-group">
+            <button type="submit">Send Message</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ Site Footer ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Deepika Panthee</p>
+    </div>
+  </footer>
+
+</body>
+</html>

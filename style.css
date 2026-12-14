@@ -363,6 +363,53 @@ section > .container > p,
   font-size: 0.96rem;
 }
 
+/* Collapsible "Description" toggle (native <details>/<summary>) */
+.project-details {
+  flex: 1;
+}
+
+.project-details summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--primary);
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  user-select: none;
+  width: fit-content;
+}
+
+.project-details summary::-webkit-details-marker {
+  display: none;
+}
+
+/* Chevron: points right when closed, rotates down when open */
+.project-details summary::after {
+  content: "";
+  width: 0;
+  height: 0;
+  border-top: 5px solid transparent;
+  border-bottom: 5px solid transparent;
+  border-left: 7px solid currentColor;
+  transition: transform 0.2s ease;
+}
+
+.project-details[open] summary::after {
+  transform: rotate(90deg);
+}
+
+.project-details summary:hover,
+.project-details summary:focus {
+  color: var(--primary-dark);
+}
+
+.project-details p {
+  color: var(--muted);
+  font-size: 0.96rem;
+  margin-top: 0.7rem;
+}
+
 /* Button-style link */
 .btn {
   display: inline-block;
